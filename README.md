@@ -1,6 +1,20 @@
-# Reno Notice Board
+<div align="center">
 
-A production-ready, full-stack Notice Board application built with Next.js (Pages Router), Prisma, MySQL, Tailwind CSS, and REST APIs. This application is designed to be highly responsive, modern, secure, and easily deployable to Vercel.
+# 📢 Reno Notice Board
+
+### 🚀 Modern Full-Stack Notice Board Management System
+
+A production-ready full-stack Notice Board application built with **Next.js, Prisma ORM, MySQL (TiDB Cloud), Tailwind CSS, and REST APIs**. Designed with a modern SaaS UI, responsive layouts, advanced filtering, pagination, and complete CRUD functionality.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![REST API](https://img.shields.io/badge/REST-API-green?style=flat-square)
+
+</div>
+
+Live Link: https://reno-weld.vercel.app/
 
 ---
 
